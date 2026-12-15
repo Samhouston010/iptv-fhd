@@ -1,6 +1,6 @@
 # IPTV FHD+ Playlist
 
-**4,331 Free Full HD & 4K IPTV Channels** (auto-updated daily)
+**4,274 Free Full HD & 4K IPTV Channels** (auto-updated daily)
 
 Filtered from [iptv-org/iptv](https://github.com/iptv-org/iptv) — only 1080p+ working streams.
 
@@ -19,38 +19,38 @@ EPG (program guide) is included automatically for supported countries.
 | Quality | Channels |
 |---------|----------|
 | 4K (2160p) | 11 |
-| FHD (1080p) | 4,320 |
+| FHD (1080p) | 4,263 |
 
 | Category | Count |
 |----------|-------|
-| General | 936 |
+| General | 911 |
 | News | 527 |
-| Music | 291 |
-| Religious | 273 |
-| Entertainment | 270 |
-| Sports | 208 |
-| Series | 160 |
-| Movies | 150 |
-| Kids | 106 |
-| Documentary | 102 |
+| Music | 286 |
+| Religious | 278 |
+| Entertainment | 272 |
+| Sports | 204 |
+| Series | 157 |
+| Movies | 147 |
+| Kids | 103 |
+| Documentary | 101 |
 
 | Top Countries | Channels |
 |---------------|----------|
-| US | 953 |
-| IN | 336 |
-| RU | 183 |
-| CO | 121 |
-| FR | 109 |
-| DE | 93 |
-| IT | 90 |
-| ES | 83 |
-| UK | 82 |
+| US | 950 |
+| IN | 334 |
+| RU | 182 |
+| CO | 118 |
+| FR | 113 |
+| DE | 90 |
+| ES | 89 |
+| IT | 84 |
+| UK | 83 |
 | CA | 82 |
-| MX | 81 |
-| DO | 69 |
-| CL | 68 |
-| TR | 66 |
-| AR | 61 |
+| MX | 74 |
+| CL | 73 |
+| TR | 68 |
+| DO | 66 |
+| AR | 58 |
 
 ## Auto-Update
 
